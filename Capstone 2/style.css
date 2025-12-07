@@ -1,0 +1,90 @@
+.big-container{
+    background-color: rgb(250, 243, 243);
+}
+
+
+.top-container{
+    text-align: center;
+    background-color: gainsboro;
+     display:block ;
+     padding-top: 179px;
+    position: relative;
+    height: 100vh;
+}
+
+.nuage{
+    text-wrap: left;
+}
+
+.title-text{
+    text-align:center;
+     font-size: 700px;
+    font-family: "Sacramento", 'cursive';
+}
+ 
+.nom{
+   font-family:  'Playfair Display'; 
+   font-size: xx-large;
+   font-weight: bolder ;
+}
+
+.fn{
+    font-family:"Sacramento", 'cursive';
+    font-size: xx-large;
+    font-style: italic;
+}
+.image{
+    width:1500px ;
+    height:1000px ;
+}
+
+.profile-img{
+    text-align: center;
+     font-family: 'Playfair Display';
+}
+
+.profil{
+        color: #40514e;
+        border-radius: 50%;
+}
+
+.Competences{
+    text-align: center;
+     font-family: 'Playfair Display';
+}
+
+
+.parent {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: repeat(1, 1fr);
+    width: 50%;
+    margin: 100px auto 0 auto;
+    text-align: left;
+    row-gap: 2rem;
+    column-gap: 2rem;
+}
+
+.coach{
+    width: 150px;
+    height: 200px;
+     border-radius: 50%;
+}
+
+.computer-img{
+     width: 150px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.contact-me{
+    text-align: center;
+}
+
+#h2,h3{
+    color:blue ;
+}
+
+.footer {
+    background-color: gainsboro;
+}
